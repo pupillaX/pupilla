@@ -19,7 +19,7 @@ description: "The authors and editors who publish on Pupilla — theologians, ph
   {% endunless %}{% endfor %}
   <div class="contributor-card" id="{{ c.slug }}">
     <div class="contributor-photo">
-      <img src="{{ '/assets/images/contributors/' | append: c.photo | relative_url }}" alt="{{ c.name }}" loading="lazy" />
+      {% if c.photo %}<img src="{{ '/assets/images/contributors/' | append: c.photo | relative_url }}" alt="{{ c.name }}" loading="lazy" />{% else %}{% assign _np = c.name | split: ' ' %}<span class="initials" aria-hidden="true">{{ _np.first | slice: 0 }}{{ _np.last | slice: 0 }}</span>{% endif %}
     </div>
     <div class="contributor-info">
       <h2>{{ c.name }}</h2>

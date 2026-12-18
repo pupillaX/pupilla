@@ -18,7 +18,7 @@ COLLECTIONS = {"_pupilla-preprints": ("preprints", "preprint"), "_pupilla-essays
 OUT = "language-versions"
 CODES = {"english": "en", "italiano": "it", "italian": "it", "español": "es", "espanol": "es", "spanish": "es",
          "deutsch": "de", "german": "de", "français": "fr", "francais": "fr", "french": "fr",
-         "català": "ca", "catala": "ca", "catalan": "ca", "português": "pt", "portugues": "pt",
+         "català": "ca", "catala": "ca", "catalan": "ca", "nederlands": "nl", "dutch": "nl", "vlaams": "nl", "flemish": "nl", "português": "pt", "portugues": "pt",
          "portuguese": "pt", "日本語": "ja", "japanese": "ja"}
 
 def code(name):

@@ -11,6 +11,19 @@
 # NOTE: newest contributors go at the TOP of this list — the Contributors page
 # renders entries in file order.
 
+- name: "Julie Lecoq"
+  slug: julie-lecoq
+  role: "Author"
+  photo: julie_lecoq.jpg
+  bio: "Psychologist. After a research career in the psychology of emotions, she is now an educational adviser in university teaching and a lecturer (maître de conférences) at UCLouvain, Belgium."
+  links:
+    - label: "UCLouvain"
+      url: "https://uclouvain.be/en/people/julie.lecoq"
+    - label: "ResearchGate"
+      url: "https://www.researchgate.net/profile/Julie-Lecoq"
+    - label: "LinkedIn"
+      url: "https://www.linkedin.com/in/julie-lecoq-4b38a278/"
+
 - name: "Francesc Brunés"
   slug: francesc-brunes
   aliases: ["Francesc Brunes"]

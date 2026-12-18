@@ -12,6 +12,7 @@ Usage: {% capture c %}{% include lang-code.html language=lang %}{% endcapture %}
 {%- when 'deutsch','german' -%}de
 {%- when 'français','francais','french' -%}fr
 {%- when 'català','catala','catalan' -%}ca
+{%- when 'nederlands','dutch','vlaams','flemish' -%}nl
 {%- when 'português','portugues','portuguese' -%}pt
 {%- when '日本語','japanese' -%}ja
 {%- else -%}{{ _l | slice: 0, 2 }}

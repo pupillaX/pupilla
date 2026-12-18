@@ -12,6 +12,7 @@ class="lang-badge"). Usage: {% include lang-badge.html language=lang %}
 {%- when 'deutsch','german' -%}DE
 {%- when 'français','francais','french' -%}FR
 {%- when 'català','catala','catalan' -%}CA
+{%- when 'nederlands','dutch','vlaams','flemish' -%}NL
 {%- when 'português','portugues','portuguese' -%}PT
 {%- when '日本語','japanese' -%}JA
 {%- else -%}{{ include.language | upcase | truncate: 2, '' }}
